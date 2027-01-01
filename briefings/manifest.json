@@ -1,5 +1,19 @@
 [
   {
+    "name": "알림_세레니티저녁_270101_9.30PM.html",
+    "updatedIso": "2027-01-01T21:30:00+09:00",
+    "updatedDate": "2027-01-01",
+    "updatedTime": "21:30",
+    "updatedEpoch": 1798806600,
+    "displayDate": "2027-01-01",
+    "displayTime": "9.30PM",
+    "displayEpoch": 1798806600,
+    "category": "stock",
+    "label": "알림 세레니티저녁",
+    "summary": "",
+    "source": "Claude Dispatch"
+  },
+  {
     "name": "알림_세레니티아침_270101_9.00AM.html",
     "updatedIso": "2027-01-01T09:00:00+09:00",
     "updatedDate": "2027-01-01",
